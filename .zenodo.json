@@ -1,0 +1,21 @@
+{
+  "title": "RAPID: Modeling per-UMI read counts and gene-specific amplification enables calibrated depth recovery in single-cell RNA-seq",
+  "description": "Open-source Python package, C99 BAM molecule streamer, precomputed chemistry-matched amplification profiles, reusable PBMC neural prior checkpoint, R/Seurat wrapper, and benchmark/figure reproduction scripts for RAPID.",
+  "license": "MIT",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "keywords": [
+    "single-cell RNA-seq",
+    "spatial transcriptomics",
+    "long-read RNA-seq",
+    "UMI amplification",
+    "empirical Bayes",
+    "multiple imputation",
+    "differential expression"
+  ],
+  "creators": [
+    {
+      "name": "Du, Xize"
+    }
+  ]
+}

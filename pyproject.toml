@@ -1,0 +1,101 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rapid-sc"
+version = "1.0.0"
+description = "RAPID: Modeling per-UMI read counts and gene-specific amplification enables calibrated depth recovery in single-cell RNA-seq"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Xize Du", email = "xize.du2005@gmail.com" }
+]
+keywords = [
+  "single-cell",
+  "scRNA-seq",
+  "spatial-transcriptomics",
+  "long-read-RNA-seq",
+  "UMI",
+  "empirical-Bayes",
+  "sequencing-depth",
+  "differential-expression",
+  "multiple-imputation",
+  "scanpy",
+  "anndata"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "numpy>=1.23",
+  "scipy>=1.10",
+  "pandas>=1.5",
+  "torch>=2.0",
+  "h5py>=3.7",
+  "scikit-learn>=1.2",
+]
+
+[project.optional-dependencies]
+scanpy = [
+  "anndata>=0.9",
+  "scanpy>=1.9",
+  "matplotlib>=3.6",
+]
+bam = [
+  "pysam>=0.21",
+]
+figures = [
+  "matplotlib>=3.6",
+  "marsilea>=0.3",
+  "adjustText>=0.8",
+  "xlsxwriter>=3.1",
+]
+dev = [
+  "pytest>=7.2",
+  "anndata>=0.9",
+  "matplotlib>=3.6",
+]
+all = [
+  "anndata>=0.9",
+  "scanpy>=1.9",
+  "matplotlib>=3.6",
+  "pysam>=0.21",
+  "pytest>=7.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/XizeDu-cn/RAPID"
+Repository = "https://github.com/XizeDu-cn/RAPID"
+Issues = "https://github.com/XizeDu-cn/RAPID/issues"
+
+[project.scripts]
+rapid = "rapid.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["rapid*"]
+
+[tool.setuptools.package-data]
+rapid = [
+  "assets/dictionaries/*.json",
+  "assets/dictionaries/*.json.gz",
+  "assets/pretrained/*.pt",
+  "assets/pretrained/*.json",
+  "assets/pretrained/*.txt",
+  "csrc/*.c",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "RAPID: Modeling per-UMI read counts and gene-specific amplification enables calibrated depth recovery in single-cell RNA-seq"
+message: "If you use RAPID in your research, please cite our paper and software release."
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/XizeDu-cn/RAPID"
+url: "https://github.com/XizeDu-cn/RAPID"
+authors:
+  - family-names: "Du"
+    given-names: "Xize"
+    email: "xize.du2005@gmail.com"
+keywords:
+  - single-cell RNA-seq
+  - spatial transcriptomics
+  - long-read RNA-seq
+  - UMI amplification
+  - empirical Bayes
+  - multiple imputation
+  - differential expression
+preferred-citation:
+  type: article
+  title: "Modeling per-UMI read counts and gene-specific amplification enables calibrated depth recovery in single-cell RNA-seq"
+  authors:
+    - family-names: "Du"
+      given-names: "Xize"
+  year: 2026
